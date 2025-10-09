@@ -4,7 +4,6 @@ dependencies:
     - ipykernel=6.29
     - scipy=1.13
     - numpy=2.0
-    - json=2.0
     - h5py=3.12
     - matplotlib=3.9
     - IPython=8.18
